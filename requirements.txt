@@ -1,0 +1,14 @@
+langgraph
+langchain-groq
+langchain-community
+aiosqlite
+sqlalchemy
+chromadb
+sentence-transformers
+wikipedia-api
+arxiv
+pypdf2
+python-dotenv
+pydantic-settings
+fastapi
+uvicorn[standard]

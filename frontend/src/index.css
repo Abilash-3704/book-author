@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Global reset ─────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #09090f;
+  color: #e8e2d6;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100dvh;
+}
+
+/* ─── Focus ring ────────────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid #c8902a;
+  outline-offset: 2px;
+}
+
+/* ─── Input base ────────────────────────────────────────────────────────── */
+.field-input {
+  @apply w-full bg-transparent border border-border rounded-lg px-4 py-3
+         text-ink-1 placeholder-ink-3 transition-all duration-200;
+}
+.field-input:focus {
+  @apply outline-none border-amber;
+  box-shadow: 0 0 0 3px rgba(200, 144, 42, 0.15);
+}
+
+/* ─── Book prose ────────────────────────────────────────────────────────── */
+/* Applied to the rendered Markdown so the book feels like a real document */
+.book-prose {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.0625rem;
+  line-height: 1.85;
+  color: #ddd8cc;
+  max-width: 72ch;
+  margin: 0 auto;
+}
+
+.book-prose h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #e8e2d6;
+  margin: 0 0 0.25rem;
+}
+
+.book-prose h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #e8e2d6;
+  margin: 2.5rem 0 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #252540;
+}
+
+.book-prose h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #c8d0e0;
+  margin: 1.75rem 0 0.5rem;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.book-prose p {
+  margin: 0 0 1.25rem;
+}
+
+.book-prose strong {
+  color: #e8a838;
+  font-weight: 600;
+}
+
+.book-prose em {
+  font-style: italic;
+  color: #b8b4aa;
+}
+
+.book-prose blockquote {
+  border-left: 3px solid #c8902a;
+  padding: 0.75rem 1.25rem;
+  margin: 1.5rem 0;
+  background: rgba(200, 144, 42, 0.06);
+  border-radius: 0 8px 8px 0;
+  color: #b0aa9e;
+  font-style: italic;
+}
+
+.book-prose ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.book-prose ol li {
+  margin-bottom: 0.4rem;
+}
+
+.book-prose ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+  list-style-type: disc;
+}
+
+.book-prose hr {
+  border: none;
+  border-top: 1px solid #252540;
+  margin: 2.5rem 0;
+}
+
+.book-prose code {
+  background: rgba(255,255,255,0.06);
+  border-radius: 4px;
+  padding: 0.1em 0.4em;
+  font-size: 0.875em;
+  font-family: 'Fira Code', 'Courier New', monospace;
+  color: #9ecfd0;
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a2a3e; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #3a3a55; }
