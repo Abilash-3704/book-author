@@ -169,5 +169,3 @@ python -m pytest tests/unit/ -v
 - **Append-only ledger** — rejected chapter entries are marked `superseded=True` rather than deleted, preserving the full audit trail
 - **Style never blocks** — factual errors and term conflicts hard-fail; style issues attach as editorial notes so a fixable chapter doesn't stall the pipeline
 - **Three-tier fact retrieval** — local corpus (fast, confident) → Wikipedia (broad coverage) → auto-flag (nothing found); web search is the escape hatch, not the default
-
-See [CLAUDE.md](CLAUDE.md) for the full architecture specification.
